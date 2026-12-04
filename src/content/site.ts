@@ -37,11 +37,11 @@ import {
 
 /* ---------- Company ---------- */
 export const company = {
-  name: "WinStaff Solutions",
-  tagline: "Your Global Offshore Recruitment Partner",
+  name: "Zaffyy",
+  tagline: "Sourcing Your Future.",
   description:
-    "WinStaff Solutions is an offshore recruitment partner for employers and staffing firms worldwide, providing talent sourcing, full-cycle recruiting and RPO from our delivery center in Pune, India.",
-  url: "https://www.winstaffsolutions.com", // TODO: confirm domain
+    "Zaffyy is an offshore recruitment partner for employers and staffing firms worldwide, providing talent sourcing, full-cycle recruiting and RPO from our delivery center in Pune, India.",
+  url: "https://www.zaffyy.com",
   location: "Pune, Maharashtra, India",
   address: {
     street: "Office No: 1610, Tower 09, Bramhacorp Business Park",
@@ -51,9 +51,9 @@ export const company = {
     country: "India",
   },
   mapsUrl: "https://www.google.com/maps/place/Beacon+Martech/data=!4m2!3m1!1s0x0:0xb5f851c353dba440",
-  email: "contact@winstaffsolutions.com",
+  email: "contact@zaffyy.com",
   social: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/company/winstaff/home/", key: "linkedin" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/zaffyy/home/", key: "linkedin" },
   ] as { label: string; href: string; key: "linkedin" | "facebook" | "instagram" }[],
 };
 
@@ -80,11 +80,11 @@ export const hero = {
   badge: "Recruiting for global clients, on your hours",
   headline: { before: "Focus on what you do best. We'll handle the", highlight: "recruiting." },
   subtext:
-    "WinStaff Solutions gives companies and staffing firms dedicated offshore sourcers and recruiters who work your requisitions as an extension of your team, from sourcing and screening to submissions, interviews and offers.",
+    "Zaffyy gives companies and staffing firms dedicated offshore sourcers and recruiters who work your requisitions as an extension of your team, from sourcing and screening to submissions, interviews and offers.",
   proofPoints: ["Dedicated recruiters on your time zone", "Scale up or down as hiring changes", "Lower cost than in-house hiring"], // TODO: confirm
   image: {
     src: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80",
-    alt: "WinStaff recruiters reviewing candidate profiles for a client",
+    alt: "Zaffyy recruiters reviewing candidate profiles for a client",
   },
   imageSecondary: {
     src: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80",
@@ -232,7 +232,7 @@ export const whyChooseUs = {
     "An offshore recruiting team lets you cover more requisitions and respond to hiring demand faster, without the cost and lead time of adding in-house recruiters.",
   image: {
     src: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80",
-    alt: "WinStaff recruitment team collaborating in the Pune delivery center",
+    alt: "Zaffyy recruitment team collaborating in the Pune delivery center",
   },
   features: [
     {
@@ -272,14 +272,14 @@ export const faqs: FAQ[] = [
       "Offshore recruiting is when a company uses a recruitment team based in another country to source, screen and coordinate candidates for its open roles. Employers and staffing firms use offshore recruiters to add recruiting capacity at a lower cost than hiring more in-house recruiters.",
   },
   {
-    question: "Who is WinStaff Solutions?",
+    question: "Who is Zaffyy?",
     answer:
-      "WinStaff Solutions is an offshore recruitment partner for employers and staffing firms worldwide, with its delivery center in Pune, India. We provide talent sourcing, full-cycle recruiting, dedicated recruiters and recruitment process outsourcing (RPO) for IT, semiconductor, engineering and corporate roles.",
+      "Zaffyy is an offshore recruitment partner for employers and staffing firms worldwide, with its delivery center in Pune, India. We provide talent sourcing, full-cycle recruiting, dedicated recruiters and recruitment process outsourcing (RPO) for IT, semiconductor, engineering and corporate roles.",
   },
   {
-    question: "How does offshore recruiting with WinStaff work?",
+    question: "How does offshore recruiting with Zaffyy work?",
     answer:
-      "A WinStaff team in Pune, India works on your open requisitions as an extension of your recruiting function. We agree the scope with you, whether that is sourcing only, full-cycle recruiting or a managed RPO program, and report on progress throughout.",
+      "A Zaffyy team in Pune, India works on your open requisitions as an extension of your recruiting function. We agree the scope with you, whether that is sourcing only, full-cycle recruiting or a managed RPO program, and report on progress throughout.",
   },
   {
     question: "Why do staffing firms use offshore recruiters?",
@@ -320,9 +320,9 @@ export const rpoFaqs: FAQ[] = [
       "Recruitment process outsourcing (RPO) is when a company hands part or all of its hiring process to an external recruitment provider. The RPO provider works as an extension of the company's team, handling activities such as sourcing, screening, interview coordination and offer management.",
   },
   {
-    question: "What RPO models does WinStaff offer?",
+    question: "What RPO models does Zaffyy offer?",
     answer:
-      "WinStaff offers four RPO models: a dedicated sourcer or recruiter model, partial RPO for selected recruitment stages, end-to-end RPO covering requirement intake to offer, and project-based RPO for hiring campaigns or expansions.",
+      "Zaffyy offers four RPO models: a dedicated sourcer or recruiter model, partial RPO for selected recruitment stages, end-to-end RPO covering requirement intake to offer, and project-based RPO for hiring campaigns or expansions.",
   },
   {
     question: "How is RPO different from a staffing agency?",
@@ -330,7 +330,7 @@ export const rpoFaqs: FAQ[] = [
       "A staffing agency fills individual roles, usually for a fee per placement. An RPO provider takes responsibility for your recruitment process itself, with dedicated recruiters, agreed responsibilities and regular reporting, so it suits ongoing or high-volume hiring.",
   },
   {
-    question: "Which roles can WinStaff support through RPO?",
+    question: "Which roles can Zaffyy support through RPO?",
     answer:
       "Our RPO teams recruit for information technology, semiconductor and electronics, engineering and manufacturing, and corporate and professional services roles for clients worldwide.",
   },
@@ -368,7 +368,7 @@ export const footer = {
   ] satisfies NavLink[],
   companyLinks: [
     ...nav,
-    { label: "Why WinStaff", href: "/employers" },
+    { label: "Why Zaffyy", href: "/employers" },
   ] satisfies NavLink[],
   headOffice: {
     title: "Head office",
@@ -384,16 +384,16 @@ export const footer = {
     { label: "Terms of Use", href: "/terms" },
   ] satisfies NavLink[],
   copyright: `© 2026 ${company.name}. All rights reserved.`,
-  watermark: "WINSTAFF",
+  watermark: "ZAFFYY",
 };
 
 /* ---------- About page ---------- */
 export const about = {
   hero: {
-    eyebrow: "About WinStaff",
+    eyebrow: "About Zaffyy",
     title: { before: "The offshore recruiting team behind", highlight: "global hiring" },
     description:
-      "WinStaff Solutions is an offshore recruitment partner for employers and staffing firms worldwide. We help our clients:",
+      "Zaffyy is an offshore recruitment partner for employers and staffing firms worldwide. We help our clients:",
     pillars: ["Source faster", "Hire better", "Scale on demand"],
     cards: [
       { title: "Pune, India", text: "Delivery center" },
@@ -401,14 +401,14 @@ export const about = {
     ],
     image: {
       src: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=80",
-      alt: "WinStaff team members collaborating in a bright, modern office",
+      alt: "Zaffyy team members collaborating in a bright, modern office",
     },
   },
   story: {
     eyebrow: "Who we are",
     title: "Built on the belief that great companies are built by great teams",
     paragraphs: [
-      "WinStaff Solutions was founded on a simple idea: give growing companies the recruiting capacity they need, without the cost of building it all in-house.",
+      "Zaffyy was founded on a simple idea: give growing companies the recruiting capacity they need, without the cost of building it all in-house.",
       "Today our sourcers and recruiters in Pune, India support employers and staffing firms around the world across information technology, semiconductor and electronics, engineering and manufacturing, and corporate and professional roles.",
       "We work as an extension of our clients' teams, in their tools and on their hours. We are honest about the market, we report clearly on progress, and we take responsibility for the quality of every submission.",
     ],
@@ -743,10 +743,10 @@ export const contactPage = {
       { value: "job-seeker", label: "I'm looking for a job" },
     ],
     serviceOptions: ["Talent sourcing", "Full-cycle recruiting", "Dedicated recruiters", "Partial RPO", "End-to-end RPO", "Project-based hiring", "Not sure yet"],
-    roleOptions: ["Information Technology", "Semiconductor & Electronics", "Engineering & Manufacturing", "Corporate & Professional", "Recruiting career at WinStaff (Pune)", "Other"],
+    roleOptions: ["Information Technology", "Semiconductor & Electronics", "Engineering & Manufacturing", "Corporate & Professional", "Recruiting career at Zaffyy (Pune)", "Other"],
     success: {
       title: "Thanks, we have your message.",
-      description: "A WinStaff team member will contact you within one business day.",
+      description: "A Zaffyy team member will contact you within one business day.",
     },
   },
   nextSteps: {
@@ -767,10 +767,10 @@ export const contactPage = {
 /* ---------- For Employers page ---------- */
 export const employersPage = {
   hero: {
-    eyebrow: "Why WinStaff",
+    eyebrow: "Why Zaffyy",
     title: "De-risk your hiring operations. At scale.",
     description:
-      "Whether you need one dedicated sourcer, a full recruiting team or a managed RPO program, WinStaff gives employers and staffing firms a single, accountable offshore partner.",
+      "Whether you need one dedicated sourcer, a full recruiting team or a managed RPO program, Zaffyy gives employers and staffing firms a single, accountable offshore partner.",
     image: {
       src: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1600&q=80",
       alt: "Hiring manager and recruiter reviewing shortlisted candidates",
@@ -824,19 +824,19 @@ export const rpoPage = {
     eyebrow: "Your Recruitment Function. Our Delivery Expertise.",
     title: "Recruitment Process Outsourcing (RPO) Services",
     description:
-      "At WinStaff Solutions, we help organizations streamline their recruitment operations through flexible, scalable, and results-driven Recruitment Process Outsourcing (RPO) solutions. From talent sourcing and candidate screening to interview coordination and recruitment delivery, our team works as an extension of your organization to support your hiring goals.",
+      "At Zaffyy, we help organizations streamline their recruitment operations through flexible, scalable, and results-driven Recruitment Process Outsourcing (RPO) solutions. From talent sourcing and candidate screening to interview coordination and recruitment delivery, our team works as an extension of your organization to support your hiring goals.",
     secondary:
       "Whether you need support for specific positions, ongoing recruitment requirements, or a dedicated recruitment team, we deliver solutions aligned with your business objectives.",
     image: {
       src: "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?auto=format&fit=crop&w=1600&q=80",
-      alt: "WinStaff recruitment team working on a client's hiring pipeline",
+      alt: "Zaffyy recruitment team working on a client's hiring pipeline",
     },
   },
   services: {
     eyebrow: "Our RPO services",
     title: "Support for one stage of recruitment, or all of it",
     description:
-      "Every organization has different hiring priorities, recruitment challenges, and workforce requirements. WinStaff Solutions offers flexible RPO services that can support individual stages of recruitment or a broader, integrated hiring process.",
+      "Every organization has different hiring priorities, recruitment challenges, and workforce requirements. Zaffyy offers flexible RPO services that can support individual stages of recruitment or a broader, integrated hiring process.",
     items: [
       {
         title: "End-to-End Recruitment Process Outsourcing",
@@ -910,7 +910,7 @@ export const rpoPage = {
       {
         title: "End-to-End RPO Model",
         description:
-          "Delegate an agreed portion or the entirety of the recruitment process to WinStaff Solutions, from workforce requirement intake to candidate selection and offer-stage coordination, with clearly defined responsibilities and reporting.",
+          "Delegate an agreed portion or the entirety of the recruitment process to Zaffyy, from workforce requirement intake to candidate selection and offer-stage coordination, with clearly defined responsibilities and reporting.",
         fit: "Best for organizations that want a fully managed recruitment function.",
         icon: ListChecks,
       },

@@ -15,7 +15,7 @@ import { ctas, employersPage } from "@/content/site";
 export const metadata: Metadata = pageMetadata({
   title: "Why Choose an Offshore Recruiting Partner",
   description:
-    "De-risk your hiring with WinStaff Solutions: dedicated offshore sourcers and recruiters, RPO programs and clear reporting for employers and staffing firms worldwide.",
+    "De-risk your hiring with Zaffyy: dedicated offshore sourcers and recruiters, RPO programs and clear reporting for employers and staffing firms worldwide.",
   path: "/employers",
 });
 
@@ -23,9 +23,9 @@ export default function EmployersPage() {
   const { hero } = employersPage;
   return (
     <>
-      <JsonLd data={breadcrumbSchema([{ name: "Why WinStaff", path: "/employers" }])} />
+      <JsonLd data={breadcrumbSchema([{ name: "Why Zaffyy", path: "/employers" }])} />
       <PageHero
-        crumbs={[{ label: "Why WinStaff" }]}
+        crumbs={[{ label: "Why Zaffyy" }]}
         eyebrow={hero.eyebrow}
         title={hero.title}
         description={hero.description}

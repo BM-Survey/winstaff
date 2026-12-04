@@ -2,20 +2,21 @@
 
 /* ---------- Design tokens (single source of truth) ---------- */
 @theme {
-  /* Brand (sampled from the WinStaff logo: #0670a0 blue on #c9c9c9 grey) */
-  --color-primary: #0670a0;
-  --color-primary-dark: #054f72;
-  --color-primary-soft: #e4f0f7;
-  --color-logo-grey: #c9c9c9;
-  --color-accent: #f2a51a; /* warm amber for CTAs, contrasts with the blue */
-  --color-accent-dark: #c7820a;
-  --color-accent-soft: #fdf1da;
+  /* Brand (sampled from the Zaffyy logo: violet ribbon #3d0080 to #9227f9, tagline bar #560fa0) */
+  --color-primary: #560fa0;
+  --color-primary-dark: #3d0080;
+  --color-primary-bright: #9227f9; /* light end of the logo ribbon */
+  --color-primary-soft: #f3ebfd;
+  /* Accent: orchid pink, the warm end of the violet family. Reads on white and on violet. */
+  --color-accent: #ff6fb5;
+  --color-accent-dark: #c21f78;
+  --color-accent-soft: #ffe8f3;
 
   /* Neutrals */
-  --color-ink: #0f2334;
-  --color-muted: #55687a;
-  --color-surface: #f3f6f9; /* light grey section bg */
-  --color-line: #e2e8ee;
+  --color-ink: #1c1230;
+  --color-muted: #5f5870;
+  --color-surface: #f7f5fb; /* light grey section bg */
+  --color-line: #e9e4f1;
 
   /* Typography */
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
@@ -25,8 +26,8 @@
   --radius-pill: 9999px;
 
   /* Elevation */
-  --shadow-soft: 0 1px 2px rgb(6 112 160 / 0.05), 0 8px 24px -8px rgb(6 112 160 / 0.14);
-  --shadow-float: 0 12px 40px -12px rgb(5 79 114 / 0.3);
+  --shadow-soft: 0 1px 2px rgb(86 15 160 / 0.05), 0 8px 24px -8px rgb(86 15 160 / 0.14);
+  --shadow-float: 0 12px 40px -12px rgb(61 0 128 / 0.3);
 
   /* Layout */
   --container-site: 80rem; /* 1280px */
@@ -60,6 +61,13 @@ body {
   background-repeat: no-repeat;
   background-size: 100% 0.35em;
   background-position: 0 92%;
+}
+/* Logo-ribbon gradient text, for the hero highlight word */
+.text-brand-gradient {
+  background: linear-gradient(100deg, var(--color-primary-bright) 0%, var(--color-accent-dark) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 @keyframes float-y {
   0%,

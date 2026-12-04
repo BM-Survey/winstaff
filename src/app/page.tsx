@@ -11,9 +11,9 @@ import { FAQ } from "@/components/home/FAQ";
 import { CTABanner } from "@/components/ui/CTABanner";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Offshore Recruiting & RPO Services Worldwide | WinStaff",
+  title: "Offshore Recruiting & RPO Services Worldwide | Zaffyy",
   description:
-    "WinStaff Solutions is an offshore recruitment partner for employers and staffing firms worldwide: talent sourcing, full-cycle recruiting, dedicated recruiters and RPO.",
+    "Zaffyy is an offshore recruitment partner for employers and staffing firms worldwide: talent sourcing, full-cycle recruiting, dedicated recruiters and RPO.",
   path: "/",
   absoluteTitle: true,
 });

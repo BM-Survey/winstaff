@@ -121,7 +121,7 @@ $subject = $audience . ' enquiry — ' . $data['name']
     . ($data['company'] !== '' ? ' (' . $data['company'] . ')' : '');
 
 $payload = [
-    'sender'      => ['name' => 'WinStaff Solutions Website', 'email' => $sender],
+    'sender'      => ['name' => 'Zaffyy Website', 'email' => $sender],
     'to'          => [['email' => $recipient]],
     'replyTo'     => ['email' => $data['email'], 'name' => $data['name']],
     'subject'     => $subject,

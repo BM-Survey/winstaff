@@ -1,6 +1,6 @@
-# WinStaff Solutions
+# Zaffyy
 
-Marketing site for WinStaff Solutions. Next.js 16 (App Router) + Tailwind CSS 4,
+Marketing site for Zaffyy. Next.js 16 (App Router) + Tailwind CSS 4,
 built as a static export and hosted on Hostinger shared (PHP/HTML) hosting.
 
 ## Local development
@@ -32,7 +32,7 @@ answers the visitor. All user input is HTML-escaped into the message body.
 **one level above `public_html`** so it is never downloadable:
 
 ```
-/home/<user>/domains/winstaffsolutions.com/
+/home/<user>/domains/zaffyy.com/
 ├── brevo-config.php      ← credentials live here (NOT web-accessible)
 └── public_html/          ← contents of out/ go here
     ├── index.html
@@ -57,10 +57,11 @@ Copy `brevo-config.example.php` to that path as `brevo-config.php` and fill in:
 
 ### Mail/DNS notes
 
-- MX points to Google Workspace (`smtp.google.com`), so `contact@winstaffsolutions.com`
-  is a Workspace mailbox.
-- Brevo DKIM is published via the `brevo1` / `brevo2` CNAME records; this is what
-  authenticates the form's mail. Do not remove them.
+- `contact@zaffyy.com` must be a real, working mailbox: it is shown on the site and
+  receives the contact-form enquiries.
+- Verify `zaffyy.com` (or `contact@zaffyy.com`) as a sender in Brevo and publish the
+  DKIM records Brevo gives you (`brevo1` / `brevo2` CNAMEs). This is what
+  authenticates the form's mail; without it, sending fails or lands in spam.
 - A hard bounce causes Brevo to add the recipient to its suppression list and
   silently stop sending there. If enquiries stop arriving, check Brevo's blocked
   contacts first.

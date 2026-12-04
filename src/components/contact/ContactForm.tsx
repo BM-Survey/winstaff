@@ -168,7 +168,7 @@ export function ContactForm() {
 
       <label className="mt-5 flex items-start gap-3 text-sm text-muted">
         <input type="checkbox" name="consent" required className="mt-1 size-4 rounded border-line accent-primary" />
-        <span>I agree to be contacted by WinStaff Solutions about my enquiry.</span>
+        <span>I agree to be contacted by Zaffyy about my enquiry.</span>
       </label>
 
       {error ? (

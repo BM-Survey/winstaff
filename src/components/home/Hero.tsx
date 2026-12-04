@@ -12,7 +12,7 @@ export function Hero() {
       <div aria-hidden="true" className="bg-dots mask-fade-b pointer-events-none absolute inset-0" />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-32 -top-32 size-[36rem] rounded-full bg-accent/15 blur-3xl"
+        className="pointer-events-none absolute -right-32 -top-32 size-[36rem] rounded-full bg-primary-bright/15 blur-3xl"
       />
       <div
         aria-hidden="true"
@@ -32,7 +32,7 @@ export function Hero() {
 
           <h1 className="mt-6 text-4xl font-extrabold leading-[1.08] tracking-tight text-primary sm:text-5xl lg:text-6xl xl:text-[4.25rem]">
             {hero.headline.before}{" "}
-            <span className="highlight-underline text-accent-dark">{hero.headline.highlight}</span>
+            <span className="text-brand-gradient">{hero.headline.highlight}</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{hero.subtext}</p>

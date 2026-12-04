@@ -73,7 +73,7 @@ export function IndustrySection({ industry: d, index }: Props) {
               </Reveal>
               <Reveal delay={180}>
                 <div className="h-full rounded-card bg-primary p-6 text-white shadow-soft sm:p-7">
-                  <h3 className="text-sm font-semibold uppercase tracking-wider text-white/60">How WinStaff helps</h3>
+                  <h3 className="text-sm font-semibold uppercase tracking-wider text-white/60">How Zaffyy helps</h3>
                   <ul className="mt-4 space-y-3">
                     {d.howWeHelp.map((h) => (
                       <li key={h} className="flex items-start gap-2.5 text-sm text-white/90">
