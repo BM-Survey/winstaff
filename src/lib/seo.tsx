@@ -50,7 +50,7 @@ export const organizationSchema = {
   "@id": orgId,
   name: company.name,
   url: company.url,
-  logo: absoluteUrl("/logo.jpg"),
+  logo: absoluteUrl("/logo.png"),
   image: absoluteUrl("/logo.jpg"),
   description: company.description,
   slogan: company.tagline,
